@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pavão Token – O Poder da Comunidade</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar" id="navbar">
+  <div class="nav-logo">
+    <span class="logo-icon">🦚</span>
+    <span class="logo-text">PAVÃO</span>
+  </div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about"    data-pt="Sobre"       data-en="About">Sobre</a></li>
+    <li><a href="#tokenomics" data-pt="Tokenomics" data-en="Tokenomics">Tokenomics</a></li>
+    <li><a href="#roadmap"  data-pt="Roadmap"     data-en="Roadmap">Roadmap</a></li>
+    <li><a href="#team"     data-pt="Equipe"      data-en="Team">Equipe</a></li>
+    <li><a href="#howtobuy" data-pt="Como Comprar" data-en="How to Buy">Como Comprar</a></li>
+    <li><a href="#faq"      data-pt="FAQ"         data-en="FAQ">FAQ</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="lang-toggle" id="langToggle" onclick="toggleLang()">🌐 EN</button>
+    <button class="btn-launch" data-pt="Lançamento" data-en="Launch App">Lançamento</button>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="hero-particles" id="particles"></div>
+  <div class="hero-content">
+    <div class="hero-badge" data-pt="🦚 Token Oficial" data-en="🦚 Official Token">🦚 Token Oficial</div>
+    <h1 class="hero-title">PAVÃO</h1>
+    <p class="hero-slogan" data-pt="O Poder da Comunidade" data-en="The Power of the Community">O Poder da Comunidade</p>
+    <p class="hero-desc" data-pt="Uma criptomoeda criada para empoderar comunidades ao redor do mundo. Transparência, inovação e descentralização em cada transação." data-en="A cryptocurrency created to empower communities around the world. Transparency, innovation and decentralization in every transaction.">
+      Uma criptomoeda criada para empoderar comunidades ao redor do mundo. Transparência, inovação e descentralização em cada transação.
+    </p>
+    <div class="hero-buttons">
+      <a href="#howtobuy" class="btn-primary" data-pt="Comprar Agora" data-en="Buy Now">Comprar Agora</a>
+      <a href="#about"    class="btn-secondary" data-pt="Saiba Mais" data-en="Learn More">Saiba Mais</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="stat-num">1B</span>
+        <span class="stat-label" data-pt="Supply Total" data-en="Total Supply">Supply Total</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num">50K+</span>
+        <span class="stat-label" data-pt="Holders" data-en="Holders">Holders</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num">100%</span>
+        <span class="stat-label" data-pt="Comunidade" data-en="Community">Comunidade</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="coin-wrapper">
+      <div class="coin">
+        <div class="coin-face front">🦚</div>
+        <div class="coin-face back">PVÃ</div>
+      </div>
+      <div class="coin-glow"></div>
+      <div class="orbit orbit-1"><div class="orbit-dot"></div></div>
+      <div class="orbit orbit-2"><div class="orbit-dot"></div></div>
+      <div class="orbit orbit-3"><div class="orbit-dot"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TICKER ===== -->
+<div class="ticker-wrap">
+  <div class="ticker">
+    <span>🦚 PAVÃO TOKEN &nbsp;|&nbsp; $PVÃ &nbsp;|&nbsp; O Poder da Comunidade &nbsp;|&nbsp;</span>
+    <span>🦚 PAVÃO TOKEN &nbsp;|&nbsp; $PVÃ &nbsp;|&nbsp; The Power of the Community &nbsp;|&nbsp;</span>
+    <span>🦚 PAVÃO TOKEN &nbsp;|&nbsp; $PVÃ &nbsp;|&nbsp; O Poder da Comunidade &nbsp;|&nbsp;</span>
+    <span>🦚 PAVÃO TOKEN &nbsp;|&nbsp; $PVÃ &nbsp;|&nbsp; The Power of the Community &nbsp;|&nbsp;</span>
+  </div>
+</div>
+
+<!-- ===== SOBRE ===== -->
+<section class="section about" id="about">
+  <div class="container">
+    <div class="section-tag" data-pt="Sobre o Projeto" data-en="About the Project">Sobre o Projeto</div>
+    <h2 data-pt="O Que É o Pavão Token?" data-en="What Is the Pavão Token?">O Que É o Pavão Token?</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p data-pt="O Pavão Token ($PVÃ) é uma criptomoeda descentralizada criada com um único propósito: colocar o poder nas mãos da comunidade. Inspirado na beleza e majestade do pavão, este token representa diversidade, liberdade e força coletiva." data-en="Pavão Token ($PVÃ) is a decentralized cryptocurrency created with a single purpose: to put the power in the hands of the community. Inspired by the beauty and majesty of the peacock, this token represents diversity, freedom and collective strength.">
+          O Pavão Token ($PVÃ) é uma criptomoeda descentralizada criada com um único propósito: colocar o poder nas mãos da comunidade. Inspirado na beleza e majestade do pavão, este token representa diversidade, liberdade e força coletiva.
+        </p>
+        <p data-pt="Construído na blockchain mais avançada, o $PVÃ oferece transações rápidas, taxas mínimas e governança totalmente comunitária." data-en="Built on the most advanced blockchain, $PVÃ offers fast transactions, minimal fees and fully community governance.">
+          Construído na blockchain mais avançada, o $PVÃ oferece transações rápidas, taxas mínimas e governança totalmente comunitária.
+        </p>
+        <ul class="about-list">
+          <li><span class="neon-dot"></span><span data-pt="Contrato auditado e verificado" data-en="Audited and verified contract">Contrato auditado e verificado</span></li>
+          <li><span class="neon-dot"></span><span data-pt="Liquidez bloqueada por 2 anos" data-en="Liquidity locked for 2 years">Liquidez bloqueada por 2 anos</span></li>
+          <li><span class="neon-dot"></span><span data-pt="Renúncia de propriedade" data-en="Ownership renounced">Renúncia de propriedade</span></li>
+          <li><span class="neon-dot"></span><span data-pt="Governança totalmente descentralizada" data-en="Fully decentralized governance">Governança totalmente descentralizada</span></li>
+        </ul>
+      </div>
+      <div class="about-cards">
+        <div class="feature-card">
+          <div class="card-icon">⚡</div>
+          <h3 data-pt="Rápido" data-en="Fast">Rápido</h3>
+          <p data-pt="Transações em segundos com taxas quase zero" data-en="Transactions in seconds with near-zero fees">Transações em segundos com taxas quase zero</p>
+        </div>
+        <div class="feature-card">
+          <div class="card-icon">🔒</div>
+          <h3 data-pt="Seguro" data-en="Secure">Seguro</h3>
+          <p data-pt="Auditado por empresas líderes de segurança blockchain" data-en="Audited by leading blockchain security firms">Auditado por empresas líderes de segurança blockchain</p>
+        </div>
+        <div class="feature-card">
+          <div class="card-icon">🌍</div>
+          <h3 data-pt="Global" data-en="Global">Global</h3>
+          <p data-pt="Disponível para toda a comunidade mundial" data-en="Available to the entire global community">Disponível para toda a comunidade mundial</p>
+        </div>
+        <div class="feature-card">
+          <div class="card-icon">🗳️</div>
+          <h3 data-pt="Governança" data-en="Governance">Governança</h3>
+          <p data-pt="Vote e decida o futuro do projeto" data-en="Vote and decide the future of the project">Vote e decida o futuro do projeto</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TOKENOMICS ===== -->
+<section class="section tokenomics" id="tokenomics">
+  <div class="container">
+    <div class="section-tag" data-pt="Distribuição" data-en="Distribution">Distribuição</div>
+    <h2>Tokenomics</h2>
+    <div class="tokenomics-grid">
+      <div class="tokenomics-chart">
+        <div class="chart-container">
+          <canvas id="tokenChart"></canvas>
+          <div class="chart-center">
+            <span class="chart-total">1B</span>
+            <span class="chart-label" data-pt="$PVÃ Total" data-en="$PVÃ Total">$PVÃ Total</span>
+          </div>
+        </div>
+      </div>
+      <div class="tokenomics-info">
+        <div class="token-item" style="--color: #00ff88">
+          <div class="token-dot" style="background:#00ff88"></div>
+          <div class="token-detail">
+            <span class="token-name" data-pt="Comunidade & Recompensas" data-en="Community & Rewards">Comunidade & Recompensas</span>
+            <div class="token-bar"><div class="token-fill" style="width:40%; background:#00ff88"></div></div>
+          </div>
+          <span class="token-pct">40%</span>
+        </div>
+        <div class="token-item" style="--color: #00ccff">
+          <div class="token-dot" style="background:#00ccff"></div>
+          <div class="token-detail">
+            <span class="token-name" data-pt="Liquidez (DEX/CEX)" data-en="Liquidity (DEX/CEX)">Liquidez (DEX/CEX)</span>
+            <div class="token-bar"><div class="token-fill" style="width:25%; background:#00ccff"></div></div>
+          </div>
+          <span class="token-pct">25%</span>
+        </div>
+        <div class="token-item" style="--color: #a855f7">
+          <div class="token-dot" style="background:#a855f7"></div>
+          <div class="token-detail">
+            <span class="token-name" data-pt="Desenvolvimento" data-en="Development">Desenvolvimento</span>
+            <div class="token-bar"><div class="token-fill" style="width:15%; background:#a855f7"></div></div>
+          </div>
+          <span class="token-pct">15%</span>
+        </div>
+        <div class="token-item" style="--color: #f59e0b">
+          <div class="token-dot" style="background:#f59e0b"></div>
+          <div class="token-detail">
+            <span class="token-name" data-pt="Marketing" data-en="Marketing">Marketing</span>
+            <div class="token-bar"><div class="token-fill" style="width:10%; background:#f59e0b"></div></div>
+          </div>
+          <span class="token-pct">10%</span>
+        </div>
+        <div class="token-item" style="--color: #ef4444">
+          <div class="token-dot" style="background:#ef4444"></div>
+          <div class="token-detail">
+            <span class="token-name" data-pt="Equipe (Bloqueado 1 ano)" data-en="Team (Locked 1 year)">Equipe (Bloqueado 1 ano)</span>
+            <div class="token-bar"><div class="token-fill" style="width:10%; background:#ef4444"></div></div>
+          </div>
+          <span class="token-pct">10%</span>
+        </div>
+      </div>
+    </div>
+    <div class="tax-info">
+      <div class="tax-card">
+        <span class="tax-icon">📥</span>
+        <span class="tax-label" data-pt="Taxa de Compra" data-en="Buy Tax">Taxa de Compra</span>
+        <span class="tax-value">5%</span>
+      </div>
+      <div class="tax-card">
+        <span class="tax-icon">📤</span>
+        <span class="tax-label" data-pt="Taxa de Venda" data-en="Sell Tax">Taxa de Venda</span>
+        <span class="tax-value">5%</span>
+      </div>
+      <div class="tax-card">
+        <span class="tax-icon">🔥</span>
+        <span class="tax-label" data-pt="Queima Automática" data-en="Auto Burn">Queima Automática</span>
+        <span class="tax-value">2%</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ROADMAP ===== -->
+<section class="section roadmap" id="roadmap">
+  <div class="container">
+    <div class="section-tag" data-pt="Cronograma" data-en="Timeline">Cronograma</div>
+    <h2>Roadmap</h2>
+    <div class="roadmap-timeline">
+
+      <div class="roadmap-item completed">
+        <div class="roadmap-dot"><span>✓</span></div>
+        <div class="roadmap-content">
+          <div class="roadmap-phase" data-pt="Fase 1 — Fundação" data-en="Phase 1 — Foundation">Fase 1 — Fundação</div>
+          <div class="roadmap-date">Q1 2025</div>
+          <ul>
+            <li data-pt="Criação do conceito e whitepaper" data-en="Concept creation and whitepaper">Criação do conceito e whitepaper</li>
+            <li data-pt="Desenvolvimento do smart contract" data-en="Smart contract development">Desenvolvimento do smart contract</li>
+            <li data-pt="Auditoria de segurança" data-en="Security audit">Auditoria de segurança</li>
+            <li data-pt="Lançamento do website" data-en="Website launch">Lançamento do website</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="roadmap-item completed">
+        <div class="roadmap-dot"><span>✓</span></div>
+        <div class="roadmap-content">
+          <div class="roadmap-phase" data-pt="Fase 2 — Lançamento" data-en="Phase 2 — Launch">Fase 2 — Lançamento</div>
+          <div class="roadmap-date">Q2 2025</div>
+          <ul>
+            <li data-pt="Listagem em DEX (PancakeSwap)" data-en="DEX listing (PancakeSwap)">Listagem em DEX (PancakeSwap)</li>
+            <li data-pt="Campanha de marketing global" data-en="Global marketing campaign">Campanha de marketing global</li>
+            <li data-pt="10.000 holders" data-en="10,000 holders">10.000 holders</li>
+            <li data-pt="Parceria com influenciadores" data-en="Influencer partnerships">Parceria com influenciadores</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="roadmap-item active">
+        <div class="roadmap-dot"><span>⚡</span></div>
+        <div class="roadmap-content">
+          <div class="roadmap-phase" data-pt="Fase 3 — Expansão" data-en="Phase 3 — Expansion">Fase 3 — Expansão</div>
+          <div class="roadmap-date">Q3 2025</div>
+          <ul>
+            <li data-pt="Listagem em CEX tier 2" data-en="Tier 2 CEX listing">Listagem em CEX tier 2</li>
+            <li data-pt="Lançamento do staking" data-en="Staking launch">Lançamento do staking</li>
+            <li data-pt="App mobile (iOS & Android)" data-en="Mobile app (iOS & Android)">App mobile (iOS & Android)</li>
+            <li data-pt="50.000 holders" data-en="50,000 holders">50.000 holders</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="roadmap-item">
+        <div class="roadmap-dot"><span>4</span></div>
+        <div class="roadmap-content">
+          <div class="roadmap-phase" data-pt="Fase 4 — Metaverso" data-en="Phase 4 — Metaverse">Fase 4 — Metaverso</div>
+          <div class="roadmap-date">Q4 2025</div>
+          <ul>
+            <li data-pt="NFT collection Pavão" data-en="Pavão NFT collection">NFT collection Pavão</li>
+            <li data-pt="Listagem em CEX tier 1" data-en="Tier 1 CEX listing">Listagem em CEX tier 1</li>
+            <li data-pt="DAO governance" data-en="DAO governance">DAO governance</li>
+            <li data-pt="100.000+ holders" data-en="100,000+ holders">100.000+ holders</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== EQUIPE ===== -->
+<section class="section team" id="team">
+  <div class="container">
+    <div class="section-tag" data-pt="Nosso Time" data-en="Our Team">Nosso Time</div>
+    <h2 data-pt="Conheça a Equipe" data-en="Meet the Team">Conheça a Equipe</h2>
+    <div class="team-grid">
+      <div class="team-card">
+        <div class="team-avatar">🦚</div>
+        <h3>Pavão</h3>
+        <span class="team-role" data-pt="Fundadora & Visionária" data-en="Founder & Visionary">Fundadora & Visionária</span>
+        <p data-pt="Artista e empreendedora, Pavão lidera a visão de empoderar comunidades através da tecnologia blockchain." data-en="Artist and entrepreneur, Pavão leads the vision of empowering communities through blockchain technology.">Artista e empreendedora, Pavão lidera a visão de empoderar comunidades através da tecnologia blockchain.</p>
+        <div class="team-social">
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-telegram"></i></a>
+        </div>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar">💻</div>
+        <h3 data-pt="Dev Lead" data-en="Dev Lead">Dev Lead</h3>
+        <span class="team-role" data-pt="Blockchain Developer" data-en="Blockchain Developer">Blockchain Developer</span>
+        <p data-pt="5+ anos desenvolvendo contratos inteligentes e soluções DeFi de alto nível." data-en="5+ years developing smart contracts and high-level DeFi solutions.">5+ anos desenvolvendo contratos inteligentes e soluções DeFi de alto nível.</p>
+        <div class="team-social">
+          <a href="#"><i class="fab fa-github"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar">📊</div>
+        <h3 data-pt="Analista" data-en="Analyst">Analista</h3>
+        <span class="team-role" data-pt="CMO & Estrategista" data-en="CMO & Strategist">CMO & Estrategista</span>
+        <p data-pt="Especialista em marketing cripto com histórico de crescimento de comunidades a mais de 100K membros." data-en="Crypto marketing specialist with a track record of growing communities to over 100K members.">Especialista em marketing cripto com histórico de crescimento de comunidades a mais de 100K membros.</p>
+        <div class="team-social">
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-telegram"></i></a>
+        </div>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar">🔐</div>
+        <h3 data-pt="Segurança" data-en="Security">Segurança</h3>
+        <span class="team-role" data-pt="Auditor de Segurança" data-en="Security Auditor">Auditor de Segurança</span>
+        <p data-pt="Responsável por garantir a integridade e segurança de todos os contratos e transações do projeto." data-en="Responsible for ensuring the integrity and security of all project contracts and transactions.">Responsável por garantir a integridade e segurança de todos os contratos e transações do projeto.</p>
+        <div class="team-social">
+          <a href="#"><i class="fab fa-github"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== COMO COMPRAR ===== -->
+<section class="section howtobuy" id="howtobuy">
+  <div class="container">
+    <div class="section-tag" data-pt="Guia de Compra" data-en="Buying Guide">Guia de Compra</div>
+    <h2 data-pt="Como Comprar $PVÃ" data-en="How to Buy $PVÃ">Como Comprar $PVÃ</h2>
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-num">01</div>
+        <div class="step-icon">👛</div>
+        <h3 data-pt="Crie sua Carteira" data-en="Create your Wallet">Crie sua Carteira</h3>
+        <p data-pt="Baixe a MetaMask ou Trust Wallet. Configure sua carteira e guarde sua seed phrase em local seguro." data-en="Download MetaMask or Trust Wallet. Set up your wallet and store your seed phrase in a safe place.">Baixe a MetaMask ou Trust Wallet. Configure sua carteira e guarde sua seed phrase em local seguro.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">02</div>
+        <div class="step-icon">💰</div>
+        <h3 data-pt="Adicione BNB/ETH" data-en="Add BNB/ETH">Adicione BNB/ETH</h3>
+        <p data-pt="Compre BNB na Binance ou outra exchange e transfira para sua carteira MetaMask." data-en="Buy BNB on Binance or another exchange and transfer to your MetaMask wallet.">Compre BNB na Binance ou outra exchange e transfira para sua carteira MetaMask.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">03</div>
+        <div class="step-icon">🔄</div>
+        <h3 data-pt="Acesse a DEX" data-en="Access the DEX">Acesse a DEX</h3>
+        <p data-pt="Vá para PancakeSwap e conecte sua carteira. Selecione BNB para trocar por $PVÃ." data-en="Go to PancakeSwap and connect your wallet. Select BNB to swap for $PVÃ.">Vá para PancakeSwap e conecte sua carteira. Selecione BNB para trocar por $PVÃ.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">04</div>
+        <div class="step-icon">🦚</div>
+        <h3 data-pt="Compre $PVÃ!" data-en="Buy $PVÃ!">Compre $PVÃ!</h3>
+        <p data-pt="Cole o endereço do contrato $PVÃ, defina slippage para 6% e confirme a transação." data-en="Paste the $PVÃ contract address, set slippage to 6% and confirm the transaction.">Cole o endereço do contrato $PVÃ, defina slippage para 6% e confirme a transação.</p>
+      </div>
+    </div>
+    <div class="contract-box">
+      <span class="contract-label" data-pt="📋 Endereço do Contrato:" data-en="📋 Contract Address:">📋 Endereço do Contrato:</span>
+      <span class="contract-addr" id="contractAddr">0x1A2b3C4d5E6f7A8b9C0d1E2f3A4b5C6d7E8f9A0b</span>
+      <button class="copy-btn" onclick="copyContract()" data-pt="Copiar" data-en="Copy">Copiar</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="section faq" id="faq">
+  <div class="container">
+    <div class="section-tag" data-pt="Perguntas Frequentes" data-en="Frequently Asked Questions">Perguntas Frequentes</div>
+    <h2>FAQ</h2>
+    <div class="faq-list">
+
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFAQ(this)">
+          <span data-pt="O que é o Pavão Token ($PVÃ)?" data-en="What is Pavão Token ($PVÃ)?">O que é o Pavão Token ($PVÃ)?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <p data-pt="O Pavão Token é uma criptomoeda descentralizada criada para empoderar a comunidade. Ele opera na blockchain e oferece governança participativa, staking e muito mais." data-en="Pavão Token is a decentralized cryptocurrency created to empower the community. It operates on the blockchain and offers participatory governance, staking and much more.">O Pavão Token é uma criptomoeda descentralizada criada para empoderar a comunidade. Ele opera na blockchain e oferece governança participativa, staking e muito mais.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFAQ(this)">
+          <span data-pt="O contrato é auditado?" data-en="Is the contract audited?">O contrato é auditado?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <p data-pt="Sim! O contrato inteligente do $PVÃ foi auditado por empresas líderes em segurança blockchain. O relatório completo está disponível em nosso GitHub." data-en="Yes! The $PVÃ smart contract has been audited by leading blockchain security companies. The full report is available on our GitHub.">Sim! O contrato inteligente do $PVÃ foi auditado por empresas líderes em segurança blockchain. O relatório completo está disponível em nosso GitHub.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFAQ(this)">
+          <span data-pt="Qual é a supply total?" data-en="What is the total supply?">Qual é a supply total?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <p data-pt="A supply total é de 1.000.000.000 (1 bilhão) de tokens $PVÃ. Com a queima automática de 2%, a supply diminui com o tempo, aumentando o valor do token." data-en="The total supply is 1,000,000,000 (1 billion) $PVÃ tokens. With the 2% auto-burn, the supply decreases over time, increasing the token's value.">A supply total é de 1.000.000.000 (1 bilhão) de tokens $PVÃ. Com a queima automática de 2%, a supply diminui com o tempo, aumentando o valor do token.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFAQ(this)">
+          <span data-pt="Como posso participar da governança?" data-en="How can I participate in governance?">Como posso participar da governança?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <p data-pt="Todo holder de $PVÃ tem direito a voto proporcional à sua quantidade de tokens. As votações acontecem em nossa plataforma de DAO que será lançada no Q4 2025." data-en="Every $PVÃ holder has voting rights proportional to their token amount. Votes take place on our DAO platform to be launched in Q4 2025.">Todo holder de $PVÃ tem direito a voto proporcional à sua quantidade de tokens. As votações acontecem em nossa plataforma de DAO que será lançada no Q4 2025.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFAQ(this)">
+          <span data-pt="Onde posso comprar $PVÃ?" data-en="Where can I buy $PVÃ?">Onde posso comprar $PVÃ?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <p data-pt="Atualmente o $PVÃ está disponível na PancakeSwap. Em breve estaremos listados em exchanges centralizadas (CEX) tier 1 e tier 2." data-en="Currently $PVÃ is available on PancakeSwap. Soon we will be listed on tier 1 and tier 2 centralized exchanges (CEX).">Atualmente o $PVÃ está disponível na PancakeSwap. Em breve estaremos listados em exchanges centralizadas (CEX) tier 1 e tier 2.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFAQ(this)">
+          <span data-pt="Existe staking para $PVÃ?" data-en="Is there staking for $PVÃ?">Existe staking para $PVÃ?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <p data-pt="O staking será lançado no Q3 2025, permitindo que holders ganhem recompensas passivas ao bloquear seus tokens na plataforma." data-en="Staking will be launched in Q3 2025, allowing holders to earn passive rewards by locking their tokens on the platform.">O staking será lançado no Q3 2025, permitindo que holders ganhem recompensas passivas ao bloquear seus tokens na plataforma.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== COMUNIDADE ===== -->
+<section class="section community">
+  <div class="container">
+    <h2 data-pt="Junte-se à Comunidade" data-en="Join the Community">Junte-se à Comunidade</h2>
+    <p class="community-sub" data-pt="Faça parte do movimento que está mudando o mundo cripto. O poder está nas suas mãos!" data-en="Be part of the movement that is changing the crypto world. The power is in your hands!">Faça parte do movimento que está mudando o mundo cripto. O poder está nas suas mãos!</p>
+    <div class="social-grid">
+      <a href="#" class="social-card telegram">
+        <i class="fab fa-telegram"></i>
+        <span>Telegram</span>
+        <small data-pt="25K membros" data-en="25K members">25K membros</small>
+      </a>
+      <a href="#" class="social-card twitter">
+        <i class="fab fa-twitter"></i>
+        <span>Twitter / X</span>
+        <small data-pt="18K seguidores" data-en="18K followers">18K seguidores</small>
+      </a>
+      <a href="#" class="social-card discord">
+        <i class="fab fa-discord"></i>
+        <span>Discord</span>
+        <small data-pt="12K membros" data-en="12K members">12K membros</small>
+      </a>
+      <a href="#" class="social-card instagram">
+        <i class="fab fa-instagram"></i>
+        <span>Instagram</span>
+        <small data-pt="30K seguidores" data-en="30K followers">30K seguidores</small>
+      </a>
+      <a href="#" class="social-card youtube">
+        <i class="fab fa-youtube"></i>
+        <span>YouTube</span>
+        <small data-pt="8K inscritos" data-en="8K subscribers">8K inscritos</small>
+      </a>
+      <a href="#" class="social-card github">
+        <i class="fab fa-github"></i>
+        <span>GitHub</span>
+        <small data-pt="Código aberto" data-en="Open source">Código aberto</small>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">🦚 PAVÃO</div>
+        <p data-pt="O Poder da Comunidade" data-en="The Power of the Community">O Poder da Comunidade</p>
+        <p class="footer-desc" data-pt="Uma criptomoeda descentralizada criada para empoderar comunidades ao redor do mundo." data-en="A decentralized cryptocurrency created to empower communities around the world.">Uma criptomoeda descentralizada criada para empoderar comunidades ao redor do mundo.</p>
+      </div>
+      <div class="footer-links">
+        <h4 data-pt="Links Rápidos" data-en="Quick Links">Links Rápidos</h4>
+        <ul>
+          <li><a href="#about"      data-pt="Sobre"         data-en="About">Sobre</a></li>
+          <li><a href="#tokenomics" data-pt="Tokenomics"    data-en="Tokenomics">Tokenomics</a></li>
+          <li><a href="#roadmap"    data-pt="Roadmap"       data-en="Roadmap">Roadmap</a></li>
+          <li><a href="#team"       data-pt="Equipe"        data-en="Team">Equipe</a></li>
+          <li><a href="#howtobuy"  data-pt="Como Comprar"  data-en="How to Buy">Como Comprar</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4 data-pt="Recursos" data-en="Resources">Recursos</h4>
+        <ul>
+          <li><a href="#" data-pt="Whitepaper" data-en="Whitepaper">Whitepaper</a></li>
+          <li><a href="#" data-pt="Auditoria" data-en="Audit">Auditoria</a></li>
+          <li><a href="#" data-pt="GitHub" data-en="GitHub">GitHub</a></li>
+          <li><a href="#" data-pt="CoinMarketCap" data-en="CoinMarketCap">CoinMarketCap</a></li>
+          <li><a href="#" data-pt="CoinGecko" data-en="CoinGecko">CoinGecko</a></li>
+        </ul>
+      </div>
+      <div class="footer-newsletter">
+        <h4 data-pt="Newsletter" data-en="Newsletter">Newsletter</h4>
+        <p data-pt="Receba as últimas novidades do projeto." data-en="Receive the latest project news.">Receba as últimas novidades do projeto.</p>
+        <div class="newsletter-form">
+          <input type="email" placeholder="seu@email.com" data-pt-placeholder="seu@email.com" data-en-placeholder="your@email.com"/>
+          <button data-pt="OK" data-en="OK">OK</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p data-pt="© 2025 Pavão Token. Todos os direitos reservados." data-en="© 2025 Pavão Token. All rights reserved.">© 2025 Pavão Token. Todos os direitos reservados.</p>
+      <p class="disclaimer" data-pt="⚠️ Isto não é aconselhamento financeiro. Invista com responsabilidade." data-en="⚠️ This is not financial advice. Invest responsibly.">⚠️ Isto não é aconselhamento financeiro. Invista com responsabilidade.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to top -->
+<button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
