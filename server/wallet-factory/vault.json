@@ -1,0 +1,16 @@
+[
+  {
+    "whatsapp": "+5521999999999",
+    "vulgo": "Carlinhos da Laje",
+    "address": "0xdFf36726Afab321FeB84bc0049524C649cc164Db",
+    "privateKey": "0x101913d54cab9193bbfc74b446f5384caece3f30fb61ba0bc0d24af61d82cf84",
+    "createdAt": "2026-04-04T22:16:13.089Z"
+  },
+  {
+    "whatsapp": "+5521999999999",
+    "vulgo": "João",
+    "address": "0x5A18474F360f31bEC06321BeE14761238af036e9",
+    "privateKey": "0x327c9da1212fad570573198f1720d9b581d0c6b0a8e82eca50bb5b5a19d6c6e7",
+    "createdAt": "2026-04-04T22:37:42.075Z"
+  }
+]
