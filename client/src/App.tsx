@@ -19,6 +19,7 @@ import Manifesto from "./pages/Manifesto";
 import Mapa from "./pages/Mapa";
 import Cadastro from "./pages/Cadastro";
 import DashboardComite from "./pages/DashboardComite";
+import Simulacao from "./pages/Simulacao";
 import { Web3Provider } from "./components/Web3Provider";
 import { NotificationProvider } from "./contexts/NotificationContext";
 function Router() {
@@ -38,6 +39,7 @@ function Router() {
         <Route path="/mapa" component={Mapa} />
         <Route path="/cadastro" component={Cadastro} />
         <Route path="/dashboard-comite" component={DashboardComite} />
+        <Route path="/simulacao" component={Simulacao} />
         <Route component={NotFound} />
       </Switch>
     </Layout>

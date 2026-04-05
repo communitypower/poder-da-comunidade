@@ -105,3 +105,10 @@ temp/
 *.db
 *.sqlite
 *.sqlite3
+
+# Sprint zip packages
+*.zip
+
+# Sprint source archives
+pavao_sprint/
+temp_sprints/
